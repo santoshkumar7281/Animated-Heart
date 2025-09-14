@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.controls {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+canvas {
+  position: absolute;
+}
+svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+text{
+  color: white;
+  font-size: 20px;
+  font-family: Arial, sans-serif;
+
+} 
+text :active{
+  fill:red
+
+}
+
+/* @keyframes fadeInText {
+  from {
+    fill-opacity: 0;
+  }
+  to {
+    fill-opacity: 1;
+  }
+}
+
+svg text tspan {
+  fill-opacity: 0;
+  animation: fadeInText 1s ease-in-out forwards;
+} */
+
+/* svg text tspan:nth-child(1) { animation-delay: 0.5s; }
+svg text tspan:nth-child(2) { animation-delay: 1.0s; }
+svg text tspan:nth-child(3) { animation-delay: 1.5s; }
+svg text tspan:nth-child(4) { animation-delay: 2.0s; }
+svg text tspan:nth-child(5) { animation-delay: 2.5s; }
+svg text tspan:nth-child(6) { animation-delay: 3.0s; } */
